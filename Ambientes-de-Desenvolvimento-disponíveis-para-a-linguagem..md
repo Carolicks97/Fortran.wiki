@@ -1,0 +1,1 @@
+Para o desenvolvimento da linguagem é necessário um editor de texto simples ou para linguagens de programação, como CodeBlocks, Notepad++, Sublime e um compilador como o GCC (no caso do CodeBlocks, ele já possui um compilador
